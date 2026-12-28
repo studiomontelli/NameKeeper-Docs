@@ -2,7 +2,7 @@
 
 Documentation for the Unreal Engine plugin by Studio Montelli.
 
-NameKeeper is an editor-only plugin for Unreal Engine 5.8+ (Windows). It audits your project against a naming convention,
+NameKeeper is an editor-only plugin for Unreal Engine 5.8 (Windows). It audits your project against a naming convention,
 fixes prefixes by asset type and renames many assets at once, with references kept intact.
 Nothing from the plugin is included in packaged games.
 
